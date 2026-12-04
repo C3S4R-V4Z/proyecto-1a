@@ -2,7 +2,7 @@
 
 | ID | Rama | Responsable | Usuario GitHub | Revisor | Estado | Enlace PR |
 | --- | --- | --- | --- | --- | --- | --- |
-| T01 | organizacion/asignaciones | Cesar | C3S4R-V4Z | Cesar | Integrado |  |
+| T01 | organizacion/asignaciones | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/18 |
 | T02 | estructura/base | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/1 |
 | T03 | web/planteamiento | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/2 |
 | T04 | web/metodologia | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/3 |
