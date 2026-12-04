@@ -1,0 +1,120 @@
+/* Estilos generales */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Encabezado */
+header {
+  background-color: #173b63;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+header p {
+  margin-top: 10px;
+}
+
+/* Contenido principal */
+main {
+  max-width: 1100px;
+  margin: 25px auto;
+  padding: 0 20px;
+}
+
+section {
+  background-color: white;
+  margin-bottom: 20px;
+  padding: 22px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  color: #173b63;
+  border-bottom: 2px solid #2878a8;
+  padding-bottom: 8px;
+}
+
+ul {
+  padding-left: 25px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+/* Tabla de integrantes */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background-color: white;
+}
+
+th,
+td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #173b63;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #edf2f7;
+}
+
+/* Fotografías */
+td img {
+  max-width: 120px;
+  height: auto;
+  border-radius: 6px;
+}
+
+/* Enlaces */
+a {
+  color: #1769aa;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Adaptación a dispositivos pequeños */
+@media (max-width: 768px) {
+  main {
+    padding: 0 10px;
+  }
+
+  section {
+    padding: 15px;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  header h1 {
+    font-size: 26px;
+  }
+}
