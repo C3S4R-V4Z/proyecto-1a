@@ -2,22 +2,22 @@
 
 | ID | Rama | Responsable | Usuario GitHub | Revisor | Estado | Enlace PR |
 | --- | --- | --- | --- | --- | --- | --- |
-| T01 | organizacion/asignaciones | Cesar | C3S4R-V4Z | Cesar | Integrado | — |
-| T02 | estructura/base | Cesar | C3S4R-V4Z | Cesar | Integrado | — |
-| T03 | web/planteamiento | Cesar | C3S4R-V4Z | Cesar | Pendiente | — |
-| T04 | web/metodologia | Cesar | C3S4R-V4Z | Cesar | Pendiente | — |
-| T05 | web/integrantes | Cesar | C3S4R-V4Z | Cesar | Pendiente | — |
-| T06 | java/problema-1 | Cesar | C3S4R-V4Z | Cesar | Pendiente | — |
-| T07 | docs/problema-1 | Cesar | C3S4R-V4Z | Cesar | Pendiente | — |
-| T08 | pruebas/problema-1 | Cesar | C3S4R-V4Z | Cesar | Pendiente | — |
-| T09 | java/problema-2 | Cesar | C3S4R-V4Z | Cesar | Pendiente | — |
-| T10 | docs/problema-2 | Cesar | C3S4R-V4Z | Cesar | Pendiente | — |
-| T11 | pruebas/problema-2 | Cesar | C3S4R-V4Z | Cesar | Pendiente | — |
-| T12 | web/resultados | Cesar | C3S4R-V4Z | Cesar | Pendiente | — |
-| T13 | web/estilos | Cesar | C3S4R-V4Z | Cesar | Pendiente | — |
-| T14 | docs/presentacion | Cesar | C3S4R-V4Z | Cesar | Pendiente | — |
-| T15 | docs/portada-repo | Cesar | C3S4R-V4Z | Cesar | Pendiente | — |
-| T16 | revision/final | Cesar | C3S4R-V4Z | Cesar | Pendiente | — |
+| T01 | organizacion/asignaciones | Cesar | C3S4R-V4Z | Cesar | Integrado |  |
+| T02 | estructura/base | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/1 |
+| T03 | web/planteamiento | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/2 |
+| T04 | web/metodologia | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/3 |
+| T05 | web/integrantes | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/4 |
+| T06 | java/problema-1 | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/5 |
+| T07 | docs/problema-1 | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/8 |
+| T08 | pruebas/problema-1 | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/9 |
+| T09 | java/problema-2 | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/10 |
+| T10 | docs/problema-2 | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/11 |
+| T11 | pruebas/problema-2 | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/12 |
+| T12 | web/resultados | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/13 |
+| T13 | web/estilos | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/14 |
+| T14 | docs/presentacion | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/15 |
+| T15 | docs/portada-repo | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/16 |
+| T16 | revision/final | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/17 |
 
 ## Información adicional
 
