@@ -1,75 +1,129 @@
-Problema 2: Cálculo del impuesto de un equipo
+# Problema 2: Financiero-Logico
 
-Propósito
+## Enunciado y propósito
 
-Desarrollar un programa en Java que calcule el impuesto y el total a pagar por la compra de un equipo, tomando en cuenta si el comprador es estudiante acreditado y si el equipo pertenece al catálogo educativo.
+Al comprar un equipo informático, el costo final depende de políticas fiscales y de esquemas de subsidio educativo. Este programa de consola determina automáticamente el porcentaje de impuesto (o la exención) que corresponde a un comprador, y con él calcula el impuesto y el total a pagar.
 
-Entradas
+La decisión se basa en dos proposiciones lógicas:
 
-El programa solicita los siguientes datos:
+- **p:** el comprador es estudiante acreditado (1 = verdadero, 0 = falso).
+- **q:** el equipo adquirido es de catálogo educativo (1 = verdadero, 0 = falso).
 
-- Precio del equipo: número decimal que representa el costo del equipo.
-- Comprador estudiante acreditado: valor entero, donde 1 significa sí y 0 significa no.
-- Equipo de catálogo educativo: valor entero, donde 1 significa sí y 0 significa no.
+## Reglas fiscales
 
-El precio no debe ser negativo y las respuestas de las dos condiciones deben ser 0 o 1.
+| Regla | Condición | Expresión lógica | Tasa |
+|---|---|---|---|
+| 1. Exención total | Estudiante **y** equipo educativo | p ∧ q | 0 % |
+| 2. Impuesto subvencionado | Se cumple exactamente una condición | p ⊕ q | 8 % |
+| 3. Impuesto general | No es estudiante **y** el equipo no es educativo | ¬p ∧ ¬q | 16 % |
 
-Salidas
+### Tabla de verdad
 
-El programa muestra:
+| p | q | p ∧ q | p ⊕ q | ¬p ∧ ¬q | Tasa |
+|---|---|---|---|---|---|
+| 1 | 1 | V | F | F | 0 % |
+| 1 | 0 | F | V | F | 8 % |
+| 0 | 1 | F | V | F | 8 % |
+| 0 | 0 | F | F | V | 16 % |
 
-- El porcentaje de impuesto aplicable.
-- El impuesto que se debe pagar.
-- El total a pagar por el equipo.
+En cada fila solo una de las tres columnas lógicas es verdadera, por lo que las reglas cubren todos los casos sin traslaparse.
 
-También muestra mensajes de error cuando el precio es negativo o cuando las respuestas no son válidas.
+## Entradas y salidas
 
-Procedimiento de solución
+**Entradas** (en este orden):
 
-1. Solicitar el precio del equipo.
-2. Solicitar si el comprador es estudiante acreditado.
-3. Solicitar si el equipo pertenece al catálogo educativo.
-4. Verificar que el precio no sea negativo.
-5. Comprobar que las respuestas de las condiciones sean 0 o 1.
-6. Determinar el porcentaje de impuesto de acuerdo con las condiciones del comprador y del equipo.
-7. Calcular el impuesto y el total a pagar.
-8. Mostrar los resultados en pantalla.
+| Dato | Tipo en Java | Valores válidos |
+|---|---|---|
+| Precio del equipo | `double` | Número real mayor o igual a 0 |
+| p (estudiante acreditado) | `int` | Solo 1 o 0 |
+| q (catálogo educativo) | `int` | Solo 1 o 0 |
 
-Fórmulas utilizadas:
+**Salidas:**
 
-Impuesto = Precio × Porcentaje / 100
+- Impuesto aplicable (porcentaje).
+- Impuesto a pagar.
+- Total a pagar.
+- Un mensaje de error si algún dato no es válido.
 
-Total a pagar = Precio + Impuesto
+## Procedimiento de solución
 
-Partes principales del programa
+1. Leer el precio, p y q.
+2. Si el precio es negativo, mostrar error y terminar.
+3. Si p o q no valen 0 o 1, mostrar error y terminar.
+4. Convertir p y q a valores booleanos.
+5. Determinar la tasa:
+   - si p y q son verdaderos, la tasa es 0 %;
+   - si solo uno es verdadero, la tasa es 8 %;
+   - en cualquier otro caso, la tasa es 16 %.
+6. Calcular: `impuesto = precio * tasa / 100` y `total = precio + impuesto`.
+7. Mostrar tasa, impuesto y total.
 
-- "Scanner": permite leer los datos ingresados por el usuario.
-- Variables: almacenan el precio, las respuestas y el porcentaje de impuesto.
-- Condicionales "if" y "else if": validan los datos y determinan el porcentaje correspondiente.
-- Operaciones aritméticas: calculan el impuesto y el total.
-- "System.out.println": muestra los resultados.
+### Pseudocódigo
 
-Compilación y ejecución
+```
+INICIO
+  LEER precio, p, q
+  SI precio < 0 ENTONCES
+    MOSTRAR "Error: el precio no puede ser negativo."
+  SINO SI p no es 0 ni 1, o q no es 0 ni 1 ENTONCES
+    MOSTRAR "Error: escribe solo 1 o 0."
+  SINO
+    SI p = 1 Y q = 1 ENTONCES tasa = 0
+    SINO SI solo uno es 1 ENTONCES tasa = 8
+    SINO tasa = 16
+    impuesto = precio * tasa / 100
+    total = precio + impuesto
+    MOSTRAR tasa, impuesto, total
+  FIN SI
+FIN
+```
 
-Desde la carpeta del proyecto, entrar a la carpeta del código:
+## Explicación del programa
 
+- **`Scanner`:** lee los datos que el usuario escribe en la terminal.
+- **`double precio`:** guarda el precio y admite decimales.
+- **`int p` y `int q`:** guardan las proposiciones como 1 o 0.
+- **Validaciones:** dos `if` al inicio rechazan precios negativos y valores de p y q distintos de 0 y 1.
+- **`boolean esEstudiante` y `boolean esEducativo`:** convierten los enteros en valores lógicos para aplicar las reglas.
+- **`&&`:** representa la conjunción p ∧ q (regla 1).
+- **`^`:** aplicado a booleanos representa la disyunción exclusiva p ⊕ q (regla 2).
+- **`else`:** cubre el caso restante, ¬p ∧ ¬q (regla 3).
+- **Cálculo final:** el impuesto es el precio por el porcentaje entre 100, y el total es precio más impuesto.
+
+## Cómo compilar y ejecutar
+
+Requiere tener instalado el JDK de Java. Desde la raíz del repositorio:
+
+```
 cd problemas/problema-2/src
-
-Compilar el programa:
-
 javac Problema2.java
-
-Ejecutarlo:
-
 java Problema2
+```
 
-Ejemplo de ejecución
+El programa pide los datos en este orden: precio, p y q.
 
-El programa solicita el precio del equipo y las dos condiciones del comprador y del equipo. Después de ingresar los datos válidos, muestra el porcentaje de impuesto aplicable, el impuesto a pagar y el total.
+### Ejemplo explicado
 
-Casos de prueba
+Un estudiante acreditado compra un equipo de 1,000,000 que no es de catálogo educativo.
 
-Los casos de prueba manuales se encuentran en el siguiente archivo:
+```
+Precio del equipo: 1000000
+Comprador estudiante acreditado (1 = si, 0 = no): 1
+Equipo de catalogo educativo (1 = si, 0 = no): 0
+Impuesto aplicable: 8%
+Impuesto a pagar: 80000.0
+Total a pagar: 1080000.0
+```
 
-"Consultar casos de prueba" (pruebas/casos-prueba.md)
+Se cumple solo una condición (p verdadero, q falso), por lo que aplica la regla 2 con tasa de 8 %. El impuesto es 1,000,000 × 8 / 100 = 80,000 y el total es 1,080,000.
 
+## Limitaciones
+
+- Si se escribe una letra o se usa coma como separador decimal, Java lanza `InputMismatchException` y el programa se detiene.
+- El programa calcula una sola vez por ejecución (no se usan ciclos en este semestre).
+- `double` guarda unas 15 a 16 cifras significativas, por lo que con cantidades muy grandes se pierde exactitud.
+- Java muestra números de diez millones o más en notación científica (por ejemplo `1.0E7`).
+
+## Pruebas
+
+Los diez casos de prueba, con su cálculo manual y la comparación de resultados, están en [pruebas/casos-prueba.md](pruebas/casos-prueba.md).
