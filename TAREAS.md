@@ -7,7 +7,7 @@
 | T03 | web/planteamiento | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/2 |
 | T04 | web/metodologia | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/3 |
 | T05 | web/integrantes | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/4 |
-| T06 | java/problema-1 | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/5 |
+| T06 | java/problema-1 | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/7 |
 | T07 | docs/problema-1 | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/8 |
 | T08 | pruebas/problema-1 | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/9 |
 | T09 | java/problema-2 | Cesar | C3S4R-V4Z | Cesar | Integrado | https://github.com/C3S4R-V4Z/proyecto-1a/pull/10 |
