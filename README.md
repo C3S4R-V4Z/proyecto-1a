@@ -18,7 +18,7 @@ Integrantes del equipo
 
 ## Enlaces del proyecto
 
-- [Página web del proyecto](https://C3S4R-V4Z.github.io/proyecto-1a/)
+- [Página web del proyecto](https://c3s4r-v4z.github.io/proyecto-1a/)
 - [Repositorio en GitHub](https://github.com/C3S4R-V4Z/proyecto-1a)
 
 Problemas desarrollados
